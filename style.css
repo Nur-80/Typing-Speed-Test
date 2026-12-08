@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+body{
+    background:#111827;
+    color:#e5e7eb;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    min-height:100vh;
+    padding-top:30px;
+}
+.container{
+    width:90%;
+    max-width:800px;
+    text-align:center;
+}
+h1{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#22c55e;
+}
+select{
+    padding:8px 15px;
+    border-radius:6px;
+    border:none;
+    margin-bottom:20px;
+    background:#1f2937;
+    color:white;
+    font-size:16px;
+}
+#testText{
+    width:100%;
+    background:#1f2937;
+    padding:30px;
+    border-radius:12px;
+    font-size:22px;
+    line-height:35px;
+    letter-spacing:1px;
+    color:#9ca3af;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    margin-bottom:20px;
+    min-height:80px;
+}
+#testText span{
+    font-size:22px;
+}
+textarea{
+    width:100%;
+    height:120px;
+    font-size:18px;
+    margin-top:10px;
+    padding:15px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    background:#030712;
+    color:white;
+    border:2px solid #374151;
+    transition:0.3s;
+}
+textarea:focus{
+    border-color:#22c55e;
+}
+.correct{
+    color:#22c55e;
+}
+.wrong{
+    color:#ef4444;
+}
+.progressBar{
+    width:100%;
+    height:10px;
+    background:#1f2937;
+    margin-top:20px;
+    border-radius:20px;
+    overflow:hidden;
+}
+#progress{
+    height:100%;
+    width:0%;
+    background:#22c55e;
+    transition:0.3s;
+}
+.stats{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    background:#22c55e;
+    color:black;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    background:#16a34a;
+}
+.footer {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.footer p {
+  color: #475569;
+  font-size: 14px;
+}
+
+.footer h2 {
+  color: #2563EB;
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.footer span {
+  color: #64748B;
+  font-size: 12px;
+}

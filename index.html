@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Typing Speed Test</h1>
+
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <div id="testText"></div>
+
+        <textarea id="inputText" placeholder="Start typing here..."></textarea>
+
+        <div class="stats">
+            <p>Time: <span id="timer">60</span>s</p>
+            <p>Speed: <span id="wpm">0</span> WPM</p>
+            <p>Accuracy: <span id="accuracy">0</span>%</p>
+        </div>
+
+        <div class="progressBar">
+            <div id="progress"></div>
+        </div>
+
+        <button onclick="resetTest()">Restart</button>
+
+    </div>
+
+    <br>
+    <footer class="footer">
+        <p>Designed & Developed by</p>
+        <h2>Nur Mohammad Islam</h2>
+        <span>© 2026 | All Rights Reserved</span>
+    </footer>
+
+    <script src="typing.js"></script>
+
+</body>
+</html>
